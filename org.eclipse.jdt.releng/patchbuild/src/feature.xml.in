@@ -31,11 +31,11 @@
 
    <plugin
          id="org.eclipse.jdt.ui"
-         version="3.40.0.qualifier"/>
+         version="3.40.50.qualifier"/>
 
    <plugin
          id="org.eclipse.jdt.core.manipulation"
-         version="1.26.0.qualifier"/>
+         version="1.26.50.qualifier"/>
 
 <!-- no longer needs changes in beta branches: 
    <plugin
